@@ -82,7 +82,7 @@ if [ -n "$plan_info" ]; then
   sep_plan=" | "
 fi
 
-printf "%s%s%s:%s%s%s | %s%s%s%s%s" \
+printf "%s%s%s:%s%s%s | %s%s%s%s%s%s" \
   "$CYAN" "$user" "$RESET" \
   "$YELLOW" "$short_dir" "$RESET" \
   "$MAGENTA" "$model" "$RESET" \

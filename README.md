@@ -113,6 +113,19 @@ Example for Cursor users:
 }
 ```
 
+#### WSL
+
+Under WSL the plan path is a Linux path, so the editor (running on Windows)
+needs a prefix that can reach it:
+
+| Editor  | Value (replace `Ubuntu` with your distro name) |
+|---------|------------------------------------------------|
+| VS Code | `vscode://vscode-remote/wsl+Ubuntu`            |
+| Cursor  | `cursor://file//wsl.localhost/Ubuntu`          |
+
+Cursor does not resolve the `vscode-remote/wsl+…` form (it opens, but the file
+doesn't), so it opens the file through the `\\wsl.localhost\<distro>` share instead.
+
 ## How it works
 
 ```
